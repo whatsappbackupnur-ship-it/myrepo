@@ -1,1 +1,6 @@
-1hello world
+<<<<<<< HEAD
+hello world
+=======
+hello world!O
+ 
+>>>>>>> experimental
